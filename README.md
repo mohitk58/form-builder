@@ -14,7 +14,7 @@ This project demonstrates how to build dynamic, reusable, and production-ready f
     🧠 TypeScript support
     🧠 Architecture
 
-    `Form Config (Schema)
+    ```Form Config (Schema)
             ↓
     Form Builder Engine
             ↓
@@ -22,7 +22,7 @@ This project demonstrates how to build dynamic, reusable, and production-ready f
             ↓
     Reusable Components
             ↓
-    Validation Layer (Yup)`
+    Validation Layer (Yup)```
 
 # 📂 Project Structure
 
@@ -53,8 +53,8 @@ Tailwind CSS (optional)
 
 
 # 📦 Installation & Setup
-git clone https://github.com/your-username/dynamic-form-builder.git
-cd dynamic-form-builder
+git clone https://github.com/your-username/form-builder.git
+cd form-builder
 npm install
 npm run dev
 
